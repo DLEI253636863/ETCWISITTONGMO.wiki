@@ -1,1 +1,0 @@
-[สำนักรัฐบาลดิจิทัล](https://www.bing.com/search?q=%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%A5%E0%B8%A2&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%A5%E0%B8%A2&sc=11-10&sk=&cvid=EF4561A5EFF14211BE8698D7A54CC44F&ghsh=0&ghacc=0&ghpl=)
